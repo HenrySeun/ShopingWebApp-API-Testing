@@ -1,4 +1,4 @@
-# SuperStore API Testing Project
+# Shopping API Testing Project
 
 ## Project Overview
 
