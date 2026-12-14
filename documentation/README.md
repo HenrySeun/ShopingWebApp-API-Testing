@@ -108,4 +108,4 @@ JavaScript scripts are implemented in Postman to validate:
 
 Henry Obada
 
-QA Automation Engineering | API Testing | Postman | JavaScript | Playwright | GitHub Actions
+QA Automation Engineering | API Testing | Postman | JavaScript | Playwright | GitHub Actions | QA Testing
